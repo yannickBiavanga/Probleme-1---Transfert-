@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masta-Cash</title>
+</head>
+<body>
+
+<div class="container">
+    <h1>Masta-Cash TRansfert d'argent</h1>
+
+    <form id="transfertForm">
+        <label for="phone"> Numero de téléphone</label>
+        <input type="tel" id="phone" placeholder="+242 06 696 26 13">
+
+        <label for="montant"> Montant à Transferer</label>
+        <input type="number" id="montant" placeholder="5000">
+
+        <label for="motif">Motif du transfert</label>
+        <input type="text" id="motif" placeholder="Motif(Exemple : Cadeau , Aide Familliale, ...)" >
+
+        <button type="submit">Transferer</button>
+
+    </form>
+
+    <div id="confirmation">
+        <h2>Transfert Reussi</h2>
+        <p id="details"></p>
+    </div>
+
+</div>
+</body>
+</html>
